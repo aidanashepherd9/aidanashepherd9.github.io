@@ -1,1 +1,279 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aidan Shepherd | Engineering Portfolio</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f4f6f8;
+            color: #202936;
+            line-height: 1.6;
+        }
+
+        nav {
+            background: #101c2c;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        nav strong {
+            color: white;
+        }
+
+        header {
+            background: #17283c;
+            color: white;
+            padding: 85px 8%;
+        }
+
+        header h1 {
+            font-size: clamp(36px, 6vw, 56px);
+            margin: 10px 0;
+        }
+
+        header p {
+            max-width: 750px;
+            color: #cbd5e1;
+            font-size: 18px;
+        }
+
+        .subtitle {
+            color: #93c5fd;
+            font-size: 15px;
+            letter-spacing: 2px;
+        }
+
+        .button {
+            display: inline-block;
+            background: #2563eb;
+            color: white;
+            padding: 12px 22px;
+            border-radius: 5px;
+            text-decoration: none;
+            margin-top: 15px;
+        }
+
+        section {
+            max-width: 1200px;
+            margin: auto;
+            padding: 55px 6%;
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+        }
+
+        .project {
+            background: white;
+            border: 1px solid #dce2e8;
+            border-radius: 8px;
+            padding: 25px;
+        }
+
+        .project h3 {
+            margin-top: 10px;
+        }
+
+        .category {
+            color: #2563eb;
+            font-size: 12px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .result {
+            font-weight: bold;
+            color: #176347;
+        }
+
+        footer {
+            background: #101c2c;
+            color: #cbd5e1;
+            text-align: center;
+            padding: 30px;
+        }
+
+        footer a {
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <strong>Aidan Shepherd</strong>
+        <div>
+            <a href="#projects">Projects</a>
+            <a href="#about">About</a>
+            <a href="https://www.linkedin.com/in/aidan-shepherd/">LinkedIn</a>
+        </div>
+    </nav>
+
+    <header>
+        <div class="subtitle">
+            PURDUE UNIVERSITY | AEROSPACE ENGINEERING
+        </div>
+
+        <h1>Engineering Across Disciplines.</h1>
+
+        <p>
+            I am an aerospace engineering student interested in
+            solving complex technical problems at the intersection
+            of hardware, software, and systems engineering.
+            My experience spans automation architecture, electrical
+            design, embedded controls, manufacturing, and system validation.
+        </p>
+
+        <a class="button" href="#projects">Explore My Projects</a>
+    </header>
+
+    <section id="projects">
+
+        <h2>Engineering Projects</h2>
+
+        <div class="projects">
+
+            <article class="project">
+                <span class="category">Systems Architecture | Automation</span>
+                <h3>Automated Document Control System</h3>
+                <p>
+                    Independently designed and validated a
+                    scalable workflow automation architecture
+                    for FDA-regulated document control at Sysmex America.
+                </p>
+                <p class="result">
+                    1,200+ lines | Hours to 6 minutes
+                </p>
+            </article>
+
+            <article class="project">
+                <span class="category">Electrical Design | Testing</span>
+                <h3>Accessible Baseball Electronics</h3>
+                <p>
+                    Led electrical design, PCB development,
+                    component selection, and hardware validation
+                    for an audible baseball system for visually
+                    impaired athletes.
+                </p>
+                <p class="result">
+                    47% BOM cost reduction
+                </p>
+            </article>
+
+            <article class="project">
+                <span class="category">Embedded Systems | Controls</span>
+                <h3>Closed-Loop Navigation Robot</h3>
+                <p>
+                    Developed embedded C software integrating
+                    ultrasonic sensing and PID control for
+                    autonomous vehicle navigation.
+                </p>
+                <p class="result">
+                    Closed-loop hardware/software integration
+                </p>
+            </article>
+
+            <article class="project">
+                <span class="category">Manufacturing | Propulsion</span>
+                <h3>Purdue Space Program</h3>
+                <p>
+                    Supported student rocket propulsion development
+                    through CNC machining, dimensional inspection,
+                    and fabrication.
+                </p>
+                <p class="result">
+                    Hands-on manufacturing experience
+                </p>
+            </article>
+
+            <article class="project">
+                <span class="category">Programming | Data Analysis</span>
+                <h3>Machine Learning Classification</h3>
+                <p>
+                    Led a four-person team evaluating machine
+                    learning algorithms using Python, NumPy,
+                    and Pandas.
+                </p>
+                <p class="result">
+                    Comparative algorithm evaluation
+                </p>
+            </article>
+
+            <article class="project">
+                <span class="category">Mechanical Design | CAD</span>
+                <h3>Parametric Stirling Engine</h3>
+                <p>
+                    Designed a mechanical assembly using Siemens NX,
+                    applying GD&amp;T, manufacturing constraints,
+                    and formal configuration management.
+                </p>
+                <p class="result">
+                    Design for manufacturing and assembly
+                </p>
+            </article>
+
+        </div>
+    </section>
+
+    <section id="about">
+
+        <h2>About Me</h2>
+
+        <p>
+            I am pursuing a B.S. in Aerospace Engineering at
+            Purdue University, with an expected graduation
+            date of December 2028.
+        </p>
+
+        <p>
+            I am particularly interested in understanding how
+            complex engineering systems interact, identifying
+            root causes of technical problems, and developing
+            reliable solutions through systematic design and testing.
+        </p>
+
+        <h3>Technical Interests</h3>
+
+        <p>
+            Systems Engineering &bull;
+            Integration and Test &bull;
+            Hardware-in-the-Loop Testing &bull;
+            Embedded Systems &bull;
+            Avionics &bull;
+            Aerospace Systems
+        </p>
+
+    </section>
+
+    <footer>
+        <p>Aidan Shepherd | Engineering Portfolio</p>
+        <a href="https://www.linkedin.com/in/aidan-shepherd/">
+            Connect on LinkedIn
+        </a>
+    </footer>
+
+</body>
+</html>
+
